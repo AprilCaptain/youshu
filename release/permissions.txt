@@ -1,0 +1,4 @@
+package: cn.youshu.local
+uses-permission: name='android.permission.USE_BIOMETRIC'
+permission: cn.youshu.local.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission: name='cn.youshu.local.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION'

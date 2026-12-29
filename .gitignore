@@ -1,0 +1,23 @@
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.jks
+*.p12
+*.keystore
+*.idsig
+.DS_Store
+
+# Keep local candidates out of Git. Publish approved binaries as Release assets.
+release/*.apk
+release/*.zip
+release/YouShu-1.0.0.apk.sha256
+*.ysb
+*.db
+*.db-wal
+*.db-shm
+
+release/previous/
+release/YouShu-0.1.0.apk.sha256
+docs/requirements.md

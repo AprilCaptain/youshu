@@ -1,0 +1,4 @@
+Signer #1 certificate DN: CN=YouShu
+Signer #1 certificate SHA-256 digest: 2446e33b9a34d45c38612f658339a3a3539ed18f70c6109fe458805dbe391d2b
+Signer #1 certificate SHA-1 digest: 335cccf273a46daf81f9ab181ea07ab65ec595b5
+Signer #1 certificate MD5 digest: 8d0de8bee0ca083c23010b969e8f6aa2
